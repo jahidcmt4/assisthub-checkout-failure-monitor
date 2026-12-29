@@ -2,9 +2,9 @@
 /**
  * Plugin Name:          Assisthub Checkout Failure Monitor
  * Description:          Track failed WooCommerce payments, checkout errors and failed order emails, see which update came before a problem, and get an email alert when failures spike.
- * Version:              1.0.0
- * Author:               wpassisthub
- * Author URI:           https://profiles.wordpress.org/wpassisthub/
+ * Version:              1.0.1
+ * Author:               jahidcse
+ * Author URI:           https://profiles.wordpress.org/jahidcse/
  * Text Domain:          assisthub-checkout-failure-monitor
  * Requires at least:    6.5
  * Requires PHP:         7.4
@@ -19,7 +19,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'CMFWC_VERSION', '1.0.0' );
+define( 'CMFWC_VERSION', '1.0.1' );
 define( 'CMFWC_FILE', __FILE__ );
 define( 'CMFWC_PATH', plugin_dir_path( __FILE__ ) );
 define( 'CMFWC_URL', plugin_dir_url( __FILE__ ) );

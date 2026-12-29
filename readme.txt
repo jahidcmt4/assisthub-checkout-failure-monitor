@@ -1,12 +1,12 @@
 === Assisthub Checkout Failure Monitor ===
-Contributors: wpassisthub,jahidcse
+Contributors: jahidcse
 Tags: failed orders, checkout errors, payment gateway, order email, woocommerce monitor
 Requires at least: 6.5
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 WC requires at least: 8.0
 WC tested up to: 10.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -91,6 +91,9 @@ Deactivating keeps your data. Deleting the plugin removes its database table, se
 5. Alert settings.
 
 == Changelog ==
+
+= 1.0.1 =
+* Added: WordPress 7.2 Compatibility Check
 
 = 1.0.0 =
 * First release.
